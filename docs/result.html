@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>X-RAY RESULT</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="./stylesheets/result.css">
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <h2>X-Ray Scan Console</h2>
+      <p>Upload and analyze X-ray images with a professional dark-mode dashboard designed for radiology.</p>
+      <a href="#" download>
+        <button class="btn">📄 Download PDF Report</button>
+      </a>
+    </div>
+
+    <div class="middle">
+      <img src="./images/example-heatmap.png" width="400" />
+    </div>
+
+    <div class="right">
+      <div class="user-card">
+        <img src="./images/default.png" alt="User Photo">
+        <div class="user-info">
+          <strong></strong>
+          <span>Age:</span>
+          <span>Gender:</span>
+        </div>
+      </div>
+
+     <div style="display: flex; flex-direction: column; align-items: center; gap: 10px;">
+  <div class="detected-heading">Detected</div>
+  <div class="diagnosis-toggle">
+
+<div class="diag-btn" id="fracture">
+  <img src="./images/Bone.png" alt="Broken Bone">
+  Fracture
+</div>
+
+<div class="diag-btn " id="no-fracture">
+  <img src="./images/Broken-Bone.png" alt="Normal Bone">
+  No Fracture
+</div>
+
+
+  </div>
+</div>
+
+      <div class="chart-container">
+        <h3>Scan Confidence</h3>
+        <canvas id="confidenceChart"></canvas>
+      </div>
+
+      <div class="notes-box">
+        <h4>Analysis Notes</h4>
+        - Prediction: <b></b><br>
+        - Confidence: <b id="confidence-value">%</b><br>
+        - Recommendation: Further imaging if pain persists.
+      </div>
+    </div>
+  </div>
+
+<script src="./javascripts/result.js" defer></script>
+</body>
+</html>

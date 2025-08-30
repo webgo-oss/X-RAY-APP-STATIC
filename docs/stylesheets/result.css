@@ -199,3 +199,227 @@
       margin-top: 0;
       color: #4dd0e1;
     }
+
+@media (max-width: 1024px) {
+  body{
+    overflow: auto
+  }
+  .container {
+    grid-template-columns: 1fr 1.5fr; 
+    grid-template-areas:
+      "left middle"
+      "right right";
+    height: auto;
+  }
+
+  .left {
+    padding: 30px;
+  }
+
+  .middle {
+    min-height: 300px;
+  }
+
+  .right {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 195%;
+  }
+
+  .user-card,
+  .diagnosis-toggle,
+  .chart-container,
+  .notes-box {
+    width: 45%;
+    min-width: 280px;
+  }
+}
+@media (max-width: 768px) {
+  body {
+    overflow: auto;
+    padding: 10px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "left"
+      "middle"
+      "right";
+    height: auto;
+    width: 100%;         
+    max-width: 100%;     
+    margin: 0 auto;     
+    border-radius: 12px;
+  }
+
+  .left {
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+  }
+
+  .left h2 {
+    font-size: 1.5rem;
+  }
+
+  .middle {
+    padding: 20px 0;
+    justify-content: center;
+  }
+
+  .middle img {
+    max-width: 100%;
+    max-height: 260px;
+  }
+
+  .right {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 70px;      
+   width: 620px;    
+
+  }
+
+  .user-card,
+  .diagnosis-toggle,
+  .chart-container,
+  .notes-box {
+    width: 100%;         
+    max-width: 100%;      
+  }
+}
+
+@media (max-width: 426px) {
+  .left,.middle{
+    width: 410px;
+  }
+  .right{
+    width: 280px;
+  }
+  .user-card{
+    margin-left: -10px;
+  }
+  .detected-heading{
+        margin-left: -10px;
+
+  }
+  .diagnosis-toggle{
+        margin-left: -10px;
+
+  }
+  .chart-container{
+        margin-left: -10px;
+
+  }
+  .notes-box{
+        margin-left: -10px;
+
+  }
+  .left h2 {
+    font-size: 1.3rem;
+  }
+
+  .btn {
+    font-size: 0.9rem;
+    padding: 10px 20px;
+  }
+
+  .diag-btn {
+    font-size: 0.75rem;
+    padding: 10px;
+  }
+
+  .diag-btn img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .user-card img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 376px) {
+  .left{
+    width: 340px;
+  }
+  .middle{
+    width: 360px;
+  }
+  .right{
+    width: 230px;
+  }
+  .container {
+    border-radius: 8px;
+  }
+  .user-card{
+    margin-left: -50px;
+  }
+  .detected-heading{
+        margin-left: -70px;
+
+  }
+  .diagnosis-toggle{
+        margin-left: -70px;
+
+  }
+  .chart-container{
+        margin-left: -70px;
+        margin-right: -20px;
+  }
+  .notes-box{
+        margin-left: -70px;
+        margin-right: -20px;
+  }
+  .left h2 {
+    font-size: 1.1rem;
+  }
+
+  .middle img {
+    max-height: 200px;
+  }
+}
+@media (max-width: 320px) {
+  .left{
+    width: 270px;
+  }
+  .middle{
+    width: 320px;
+  }
+  .right{
+    width: 200px;
+  }
+ .user-card {
+      width: 10%;
+      padding: 2px;
+    }
+
+    .user-card img {
+      width: 30px;
+      height: 30px;
+    }
+
+    .user-info {
+      font-size: 0.7rem;
+    }
+  
+   
+    .chart-container {
+    margin-left: -38%;
+    margin-right: 0;
+      padding: 2px;
+          }
+
+    .notes-box {
+      width: 50%;
+      padding: 3px;
+margin-left: -50%;
+
+    }
+}
+
