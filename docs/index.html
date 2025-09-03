@@ -192,10 +192,10 @@
         <div class="child_block">
           <div class="time_block">
             <div class="div1">
-            <h1>12</h1>
+            <h1  id="date">12</h1>
             <div class="div2">
-            <span>sep</span>
-            <span>2025</span>
+            <span id="month">sep</span>
+            <span  id="year">2025</span>
             </div>
             </div>
             <i class="bi bi-arrow-up-right-circle"></i>
@@ -327,5 +327,21 @@
 <script src="./javascripts/bones.js" defer></script>
 <script type="module" src="./javascripts/mainmodelskli.js" defer></script>
 <script type="module" src="./javascripts/upload_file.js" defer></script>
+<script defer>
+  const months = [
+  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"
+];
+
+const today = new Date();
+
+const date = today.getDate();         
+const month = months[today.getMonth()]; 
+const year = today.getFullYear();     
+document.getElementById("date").textContent = date;
+document.getElementById("month").textContent = month;
+document.getElementById("year").textContent = year;
+
+</script>
 </body>
 </html>
